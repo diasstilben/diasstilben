@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="200" viewBox="0 0 410 200" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Contribuições nos últimos 6 meses</title>
-<desc id="d">jul: 0, ago: 0, set: 23, out: 94, nov: 205, dez: 258</desc>
+<desc id="d">jul: 0, ago: 0, set: 23, out: 94, nov: 205, dez: 259</desc>
 <rect x="0.5" y="0.5" width="409" height="199" rx="6" fill="#0D1117" stroke="#3D444D"/>
 <text x="20.0" y="31.0" fill="#F0F6FC" font-size="14" font-weight="600" text-anchor="start">Contribuições nos últimos 6 meses</text>
 <line x1="20" y1="168.5" x2="390" y2="168.5" stroke="#3D444D"/>
@@ -10,12 +10,12 @@
 <path d="M162.2 168v-5.1q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v5.1z" fill="#58A6FF"/>
 <text x="174.2" y="152.9" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">23</text>
 <text x="235.8" y="185.0" fill="#9198A1" font-size="11" font-weight="400" text-anchor="middle">out</text>
-<path d="M223.8 168v-33.2q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v33.2z" fill="#58A6FF"/>
-<text x="235.8" y="124.8" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">94</text>
+<path d="M223.8 168v-33.0q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v33.0z" fill="#58A6FF"/>
+<text x="235.8" y="125.0" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">94</text>
 <text x="297.5" y="185.0" fill="#9198A1" font-size="11" font-weight="400" text-anchor="middle">nov</text>
-<path d="M285.5 168v-77.0q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v77.0z" fill="#58A6FF"/>
-<text x="297.5" y="81.0" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">205</text>
+<path d="M285.5 168v-76.7q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v76.7z" fill="#58A6FF"/>
+<text x="297.5" y="81.3" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">205</text>
 <text x="359.2" y="185.0" fill="#9198A1" font-size="11" font-weight="400" text-anchor="middle">dez</text>
 <path d="M347.2 168v-98.0q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v98.0z" fill="#58A6FF"/>
-<text x="359.2" y="60.0" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">258</text>
+<text x="359.2" y="60.0" fill="#F0F6FC" font-size="11" font-weight="600" text-anchor="middle">259</text>
 </svg>
