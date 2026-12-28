@@ -94,8 +94,6 @@ Estudo no Instituto Politécnico da UERJ, em Nova Friburgo (RJ), e faço parte d
   </picture>
 </p>
 
-<sub>Atualizadas todo dia por um [script](scripts/estatisticas.py) deste repositório.</sub>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=110&section=footer" alt="" width="100%"/>
 </p>
