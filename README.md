@@ -1,78 +1,57 @@
-<!-- ===================== CABEÇALHO ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=200&section=header&text=Jo%C3%A3o%20Dias%20Stilben%20Teixeira&fontSize=36&fontColor=FFFFFF&fontAlignY=36&desc=Engenharia%20de%20Computa%C3%A7%C3%A3o%20%7C%20UERJ-IPRJ&descSize=17&descAlignY=56&animation=fadeIn" alt="João Dias Stilben Teixeira — Engenharia de Computação | UERJ-IPRJ" width="100%"/>
-</p>
+# João Dias Stilben Teixeira
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/diasstilben/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:joao.teixeira@grad.iprj.uerj.br"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <a href="https://www.instagram.com/_diasstilben_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-</p>
+**Estudante de Engenharia de Computação na UERJ (IPRJ)** · Sistemas embarcados e desenvolvimento web
 
-<br>
+[LinkedIn](https://www.linkedin.com/in/diasstilben/) · [E-mail](mailto:joao.teixeira@grad.iprj.uerj.br)
 
-<!-- ===================== SOBRE MIM ===================== -->
-## Sobre Mim
+## Sobre
 
-Olá! 👋 Sou o **João Dias**, tenho 20 anos e sou estudante de **Engenharia de Computação** no Instituto Politécnico da UERJ (**UERJ-IPRJ**). Atualmente faço parte do setor de **Propulsão** da **Equipe Serra Rocketry**.
+Estudo no Instituto Politécnico da UERJ, em Nova Friburgo (RJ), e faço parte do setor de propulsão da [Serra Rocketry](https://github.com/Serra-Rocketry), a equipe de foguetemodelismo.
 
-Trabalho na interseção entre o mundo físico e o digital, unindo **design de hardware** e **lógica de programação**. Tenho facilidade em transformar ideias em realidade — da prototipagem de peças físicas à programação de componentes eletrônicos.
+## Projetos
 
-- 🎓 **Formação:** Engenharia de Computação — UERJ-IPRJ
-- 🚀 **Atualmente:** Setor de Propulsão — Equipe Serra Rocketry
-- 💡 **Interesses:** Sistemas embarcados · Modelagem 3D (CAD) · Arquitetura de banco de dados
+| Projeto | O que é | Feito com |
+| :--- | :--- | :--- |
+| [**Astro**](https://github.com/diasstilben/carrinho-rc-) | Carrinho 4x4 pilotado pelo celular, por Wi-Fi, ou por controle Bluetooth. Projeto de extensão da UERJ | ESP32, C++, Fritzing |
+| [**Bistrô do Açaí**](https://bistrodoacai.com.br) | Site de pedidos e painel de gestão para duas lojas, em implantação. Código privado | JavaScript, Cloudflare, Supabase |
+| [**Brutus Rocinha**](https://brutos.joao-teixeira-464.workers.dev) | Site de pedidos com conta do cliente, programa de pontos e painel da loja. Em desenvolvimento, código privado | JavaScript, Cloudflare Workers, D1 (SQLite) |
 
-<br>
-
-<!-- ===================== STACK ===================== -->
-## Habilidades e Ferramentas
+## Habilidades
 
 | Área | Tecnologias |
 | :--- | :--- |
-| **Linguagens** | <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/> |
-| **Banco de Dados** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/> |
-| **Modelagem 3D (CAD)** | <img src="https://img.shields.io/badge/SolidWorks-C32026?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks"/> <img src="https://img.shields.io/badge/Onshape-115E59?style=for-the-badge&logo=onshape&logoColor=white" alt="Onshape"/> |
-| **Sistemas Embarcados** | <img src="https://img.shields.io/badge/Microcontroladores-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Microcontroladores"/> |
-| **Versionamento** | <a href="https://github.com/diasstilben"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a> |
+| **Linguagens** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" height="36" alt="C" title="C"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" title="C++"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" height="36" alt="Python" title="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" title="JavaScript"> |
+| **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" height="36" alt="HTML" title="HTML"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" height="36" alt="CSS" title="CSS"> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/F0F6FC"><img src="https://cdn.simpleicons.org/flask/1F2328" height="36" alt="Flask" title="Flask"></picture> |
+| **Embarcados** | <img src="https://cdn.simpleicons.org/espressif/E7352C" height="36" alt="ESP32 (Espressif)" title="ESP32 (Espressif)"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/arduino/arduino-original.svg" height="36" alt="Arduino" title="Arduino"> &nbsp; <img src="profile/fritzing.svg" height="36" alt="Fritzing" title="Fritzing"> |
+| **Banco de dados** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/5CB3E6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" height="36" alt="MySQL" title="MySQL"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sqlite/5CB3E6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sqlite/sqlite-original.svg" height="36" alt="SQLite" title="SQLite"></picture> |
+| **Ferramentas** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" height="36" alt="Git" title="Git"> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F0F6FC"><img src="https://cdn.simpleicons.org/github/1F2328" height="36" alt="GitHub" title="GitHub"></picture> |
 
-<br>
+## Estatísticas
 
-<!-- ===================== ESTATÍSTICAS ===================== -->
-## Estatísticas e Commits
-
-<!-- Card gerado pelo workflow .github/workflows/top-langs.yml -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diasstilben/diasstilben/HEAD/profile/top-langs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diasstilben/diasstilben/HEAD/profile/top-langs-light.svg">
-    <img alt="Linguagens mais usadas" src="https://raw.githubusercontent.com/diasstilben/diasstilben/HEAD/profile/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/resumo-dark.svg">
+    <img src="profile/resumo-light.svg" width="410" alt="Resumo do último ano no GitHub: contribuições, dias com contribuição, maior sequência e repositórios">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/meses-dark.svg">
+    <img src="profile/meses-light.svg" width="410" alt="Contribuições nos últimos 6 meses">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/linguagens-dark.svg">
+    <img src="profile/linguagens-light.svg" width="410" alt="Linguagens nos repositórios públicos">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/semana-dark.svg">
+    <img src="profile/semana-light.svg" width="410" alt="Contribuições por dia da semana">
   </picture>
 </p>
-
-<br>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diasstilben/diasstilben/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diasstilben/diasstilben/output/pacman-contribution-graph.svg">
-    <img alt="Gráfico de contribuições (Pac-Man)" src="https://raw.githubusercontent.com/diasstilben/diasstilben/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/diasstilben/diasstilben/output/pacman-contribution-graph.svg" width="824" alt="Gráfico de contribuições do último ano, percorrido pelo Pac-Man">
   </picture>
 </p>
 
-<br>
-
-<!-- ===================== CONTATO ===================== -->
-## Contato
-
-Entre em contato pelos canais abaixo:
-
-<p align="left">
-  <a href="mailto:joao.teixeira@grad.iprj.uerj.br"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-  <a href="https://www.linkedin.com/in/diasstilben/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/_diasstilben_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-</p>
-
-<!-- ===================== RODAPÉ ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=110&section=footer" alt="" width="100%"/>
-</p>
+<sub>Atualizadas todo dia por um [script](scripts/estatisticas.py) deste repositório.</sub>

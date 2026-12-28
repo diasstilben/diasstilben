@@ -1,0 +1,35 @@
+name: Atualizar estatísticas
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia às 00:00 (horário de Brasília)
+  workflow_dispatch:       # permite rodar manualmente pela aba Actions
+  push:
+    paths:
+      - ".github/workflows/estatisticas.yml"
+      - "scripts/estatisticas.py"
+
+permissions:
+  contents: write
+
+jobs:
+  estatisticas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Gerar os cartões
+        run: python3 scripts/estatisticas.py "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Salvar os cartões no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Atualiza estatísticas" || exit 0
+          git pull --rebase
+          git push

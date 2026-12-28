@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="200" viewBox="0 0 410 200" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Linguagens nos repositórios públicos</title>
+<desc id="d">GDScript: 66.7%, Python: 17.8%, CSS: 3.7%, C++: 3.7%, C: 3.1%, Outras: 5.0%</desc>
+<rect x="0.5" y="0.5" width="409" height="199" rx="6" fill="#0D1117" stroke="#3D444D"/>
+<text x="20.0" y="31.0" fill="#F0F6FC" font-size="14" font-weight="600" text-anchor="start">Linguagens nos repositórios públicos</text>
+<text x="20.0" y="62.0" fill="#F0F6FC" font-size="12" font-weight="400" text-anchor="start">GDScript</text>
+<rect x="122" y="54" width="218" height="8" rx="4" fill="#212830"/>
+<rect x="122" y="54" width="145.4" height="8" rx="4" fill="#58A6FF"/>
+<text x="390.0" y="62.0" fill="#9198A1" font-size="12" font-weight="400" text-anchor="end">66,7%</text>
+<text x="20.0" y="84.0" fill="#F0F6FC" font-size="12" font-weight="400" text-anchor="start">Python</text>
+<rect x="122" y="76" width="218" height="8" rx="4" fill="#212830"/>
+<rect x="122" y="76" width="38.8" height="8" rx="4" fill="#58A6FF"/>
+<text x="390.0" y="84.0" fill="#9198A1" font-size="12" font-weight="400" text-anchor="end">17,8%</text>
+<text x="20.0" y="106.0" fill="#F0F6FC" font-size="12" font-weight="400" text-anchor="start">CSS</text>
+<rect x="122" y="98" width="218" height="8" rx="4" fill="#212830"/>
+<rect x="122" y="98" width="8.1" height="8" rx="4" fill="#58A6FF"/>
+<text x="390.0" y="106.0" fill="#9198A1" font-size="12" font-weight="400" text-anchor="end">3,7%</text>
+<text x="20.0" y="128.0" fill="#F0F6FC" font-size="12" font-weight="400" text-anchor="start">C++</text>
+<rect x="122" y="120" width="218" height="8" rx="4" fill="#212830"/>
+<rect x="122" y="120" width="8.0" height="8" rx="4" fill="#58A6FF"/>
+<text x="390.0" y="128.0" fill="#9198A1" font-size="12" font-weight="400" text-anchor="end">3,7%</text>
+<text x="20.0" y="150.0" fill="#F0F6FC" font-size="12" font-weight="400" text-anchor="start">C</text>
+<rect x="122" y="142" width="218" height="8" rx="4" fill="#212830"/>
+<rect x="122" y="142" width="6.7" height="8" rx="4" fill="#58A6FF"/>
+<text x="390.0" y="150.0" fill="#9198A1" font-size="12" font-weight="400" text-anchor="end">3,1%</text>
+<text x="20.0" y="172.0" fill="#F0F6FC" font-size="12" font-weight="400" text-anchor="start">Outras</text>
+<rect x="122" y="164" width="218" height="8" rx="4" fill="#212830"/>
+<rect x="122" y="164" width="10.9" height="8" rx="4" fill="#58A6FF"/>
+<text x="390.0" y="172.0" fill="#9198A1" font-size="12" font-weight="400" text-anchor="end">5,0%</text>
+</svg>

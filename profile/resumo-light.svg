@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="200" viewBox="0 0 410 200" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Último ano no GitHub</title>
+<desc id="d">contribuições: 584; dias com contribuição: 75; maior sequência: 18 dias; repositórios públicos próprios: 9</desc>
+<rect x="0.5" y="0.5" width="409" height="199" rx="6" fill="#FFFFFF" stroke="#D1D9E0"/>
+<text x="20.0" y="31.0" fill="#1F2328" font-size="14" font-weight="600" text-anchor="start">Último ano no GitHub</text>
+<text x="20.0" y="82.0" fill="#1F2328" font-size="28" font-weight="600" text-anchor="start">584</text>
+<text x="20.0" y="102.0" fill="#59636E" font-size="12" font-weight="400" text-anchor="start">contribuições</text>
+<text x="210.0" y="82.0" fill="#1F2328" font-size="28" font-weight="600" text-anchor="start">75</text>
+<text x="210.0" y="102.0" fill="#59636E" font-size="12" font-weight="400" text-anchor="start">dias com contribuição</text>
+<text x="20.0" y="148.0" fill="#1F2328" font-size="28" font-weight="600" text-anchor="start">18 dias</text>
+<text x="20.0" y="168.0" fill="#59636E" font-size="12" font-weight="400" text-anchor="start">maior sequência</text>
+<text x="210.0" y="148.0" fill="#1F2328" font-size="28" font-weight="600" text-anchor="start">9</text>
+<text x="210.0" y="168.0" fill="#59636E" font-size="12" font-weight="400" text-anchor="start">repositórios públicos próprios</text>
+</svg>
