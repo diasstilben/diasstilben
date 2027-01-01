@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="410" height="200" viewBox="0 0 410 200" role="img" aria-labelledby="t d" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Contribuições por dia da semana</title>
-<desc id="d">seg: 103, ter: 128, qua: 80, qui: 75, sex: 89, sáb: 70, dom: 86</desc>
+<desc id="d">seg: 103, ter: 128, qua: 80, qui: 76, sex: 89, sáb: 70, dom: 86</desc>
 <rect x="0.5" y="0.5" width="409" height="199" rx="6" fill="#FFFFFF" stroke="#D1D9E0"/>
 <text x="20.0" y="31.0" fill="#1F2328" font-size="14" font-weight="600" text-anchor="start">Contribuições por dia da semana</text>
 <line x1="20" y1="168.5" x2="390" y2="168.5" stroke="#D1D9E0"/>
@@ -14,8 +14,8 @@
 <path d="M140.1 168v-59.8q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v59.8z" fill="#0969DA"/>
 <text x="152.1" y="98.2" fill="#1F2328" font-size="11" font-weight="600" text-anchor="middle">80</text>
 <text x="205.0" y="185.0" fill="#59636E" font-size="11" font-weight="400" text-anchor="middle">qui</text>
-<path d="M193.0 168v-55.8q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v55.8z" fill="#0969DA"/>
-<text x="205.0" y="102.2" fill="#1F2328" font-size="11" font-weight="600" text-anchor="middle">75</text>
+<path d="M193.0 168v-56.6q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v56.6z" fill="#0969DA"/>
+<text x="205.0" y="101.4" fill="#1F2328" font-size="11" font-weight="600" text-anchor="middle">76</text>
 <text x="257.9" y="185.0" fill="#59636E" font-size="11" font-weight="400" text-anchor="middle">sex</text>
 <path d="M245.9 168v-66.9q0 -4.0 4.0 -4.0h16.0q4.0 0 4.0 4.0v66.9z" fill="#0969DA"/>
 <text x="257.9" y="91.1" fill="#1F2328" font-size="11" font-weight="600" text-anchor="middle">89</text>
